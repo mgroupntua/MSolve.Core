@@ -1,7 +1,10 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>netstandard2.1</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    
     <Authors>George Stavroulakis, Serafeim Bakalakos, Dimitris Tsapetis</Authors>
     <Product>MSolve.Core</Product>
     <PackageProjectUrl>https://github.com/mgroupntua/MSolve.Core</PackageProjectUrl>
@@ -22,7 +25,7 @@
   </ItemGroup>
 
   <ItemGroup Condition="'$(UseLocalMSolveProjects)' == 'false'">
-    <PackageReference Include="MGroup.LinearAlgebra" Version="0.1.0-unstable.291" />
+    <PackageReference Include="MGroup.LinearAlgebra" Version="0.1.0-unstable.303" />
   </ItemGroup>
   <ItemGroup Condition="'$(UseLocalMSolveProjects)' == 'true'">
     <ProjectReference Include="..\..\LinearAlgebra\src\MGroup.LinearAlgebra\MGroup.LinearAlgebra.csproj" />
